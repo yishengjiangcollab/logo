@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+}
+
+#canvas {
+    border: 1px solid black;
+    display: block;
+    margin: 10px auto;
+}
+
+textarea {
+    width: 90%;
+    height: 150px;
+    display: block;
+    margin: 10px auto;
+}
+
+button {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+}
